@@ -33,7 +33,7 @@ export default function HeroSection({ setShowDetail, fileRef, clearUpload }) {
 
         try {
             console.log("🚀 Uploading image to server...");
-            const uploadRes = await fetch("http://localhost:3000/api/v1/rodin/upload", {
+            const uploadRes = await fetch("https://3dify-production.up.railway.app/api/v1/rodin/upload", {
                 method: "POST",
                 body: formData,
             });
@@ -67,7 +67,7 @@ export default function HeroSection({ setShowDetail, fileRef, clearUpload }) {
 
                 console.log(`🔁 Polling attempt ${attempt}/${maxAttempts}`);
 
-                const dlRes = await fetch("http://localhost:3000/api/v1/rodin/download", {
+                const dlRes = await fetch("https://3dify-production.up.railway.app/api/v1/rodin/download", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ task_uuid: uuid }),
@@ -304,7 +304,7 @@ export default function HeroSection({ setShowDetail, fileRef, clearUpload }) {
 
                             {/* ✅ Real 3D Model Viewer */}
                             <ThreeDCard
-                                src={`http://localhost:3000/api/v1/proxy-glb?url=${encodeURIComponent(glbUrl)}`}
+                                src={`https://3dify-production.up.railway.app/api/v1/proxy-glb?url=${encodeURIComponent(glbUrl)}`}
                             />
                         </motion.div>
                     </motion.div>

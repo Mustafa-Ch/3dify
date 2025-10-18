@@ -18,7 +18,7 @@ export default function LoginForm({ onDone }) {
         setMessage("");
 
         try {
-            const res = await fetch("http://localhost:3000/api/v1/login", {
+            const res = await fetch("https://3dify-production.up.railway.app/api/v1/login", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
