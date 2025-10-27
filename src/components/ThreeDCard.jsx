@@ -17,7 +17,7 @@ export default function ThreeDCard({ src, big }) {
         }
     }, []);
 
-    // ✅ Download 3D Model function
+
     const handleDownload = async () => {
         try {
             if (!src) {

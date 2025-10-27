@@ -37,7 +37,7 @@ export default function Navbar({
                         3Dify
                     </motion.div>
 
-                    {/* Desktop Links */}
+
                     <div className="hidden md:flex items-center gap-8 ml-6 text-[15px] font-medium text-gray-100">
                         {navLinks.map((link) => (
                             <motion.a
@@ -53,7 +53,7 @@ export default function Navbar({
                         ))}
                     </div>
 
-                    {/* Buttons */}
+         
                     <div className="flex items-center gap-3">
                         <motion.button
                             whileHover={{ scale: 1.05 }}

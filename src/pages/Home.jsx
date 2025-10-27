@@ -527,8 +527,10 @@ export default function Home() {
 
             <footer className="mt-16 py-8 text-center text-xs text-slate-400">
                 <div className="h-px w-full bg-white/10 mb-6" />
-                <p>© {new Date().getFullYear()} AsadAI — Convert images into immersive 3D previews with AI.</p>
+                <p>© {new Date().getFullYear()} 3Dify — Convert images into immersive 3D previews with AI.</p>
             </footer>
         </div>
     )
 }
+
+
